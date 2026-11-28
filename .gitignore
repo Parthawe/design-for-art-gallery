@@ -1,0 +1,7 @@
+node_modules/
+.DS_Store
+inventory.json
+supplemental-candidates.json
+.openai/source-sync.json
+inventory-review/
+inventory_assets.py

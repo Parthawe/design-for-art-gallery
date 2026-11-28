@@ -1,0 +1,1 @@
+{"name":"design-for-art-gallery","version":"1.0.0","private":true,"type":"module","scripts":{"build":"node scripts/build.mjs","dev":"python3 -m http.server 4173 -d dist"},"dependencies":{"sharp":"^0.34.5"}}
